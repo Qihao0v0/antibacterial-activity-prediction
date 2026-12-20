@@ -1,0 +1,34 @@
+seed = 42
+folds = 5
+validation_folds = 10
+epochs = 30
+lr = 0.001
+batch_size = 32
+top_fraction = 0.10
+
+[rf]
+n_estimators = 500
+max_features = 1.0
+n_jobs = 1
+
+[mlp]
+hidden_sizes = [512, 256]
+dropout = 0.2
+
+[dmpnn.stokes2020]
+hidden_size = 1600
+depth = 5
+ffn_layers = 1
+dropout = 0.35
+
+[dmpnn.liu2023]
+hidden_size = 300
+depth = 3
+ffn_layers = 2
+dropout = 0.0
+
+[dmpnn.wong2024]
+hidden_size = 1600
+depth = 5
+ffn_layers = 3
+dropout = 0.35

@@ -1,0 +1,12 @@
+[project]
+name = "antibacterial-activity-prediction"
+version = "0.1.0"
+description = "Five-fold comparison of antibacterial activity models on the Stokes 2020 E. coli dataset"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["rdkit==2026.9.2"]
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+experiment = ["scikit-learn==1.10.0", "torch==2.11.0", "chemprop==2.3.1", "matplotlib"]
