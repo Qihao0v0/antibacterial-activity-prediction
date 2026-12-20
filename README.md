@@ -112,4 +112,9 @@ uv pip install --index https://download.pytorch.org/whl/cu128 torch==2.11.0+cu12
 
 ## 许可证
 
-本项目代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。
+本项目的原创代码采用
+[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。
+
+第三方依赖及数据集遵循其各自的原始许可证。
+
+本项目使用的 [scbirlab/stokes-2020-ai](https://huggingface.co/datasets/scbirlab/stokes-2020-ai)数据集采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)许可证，MITNC-1.0 的限制不适用于该第三方数据集。
